@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Mediphyme</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="logo-mark">M</span>
+        <span class="logo-text">Mediphyme</span>
+      </a>
+      <nav class="nav__links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="booking.html" class="btn btn--nav">Book Now</a>
+      </nav>
+      <button class="nav__burger" id="burger"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav__mobile" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="booking.html" class="btn btn--primary">Book Now</a>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <div class="section-label reveal">What We Offer</div>
+      <h1 class="reveal">Our Services</h1>
+      <p class="reveal">Comprehensive physiotherapy — in our clinic or at your doorstep.</p>
+    </div>
+  </div>
+
+  <section class="services-detail container" id="clinic">
+    <div class="service-detail-block reveal">
+      <div class="service-detail__img">🏥</div>
+      <div class="service-detail__content">
+        <div class="section-label">In-Clinic</div>
+        <h2>In-Clinic Physiotherapy</h2>
+        <p>Our state-of-the-art clinic is equipped with the latest physiotherapy technology, providing a clinical environment designed for effective recovery. Every treatment room is private, clean, and purpose-built for your comfort.</p>
+        <p>Our team of experienced physiotherapists will conduct a thorough assessment, design a personalised treatment plan, and guide you through every step of your recovery journey.</p>
+        <ul class="service-detail__list">
+          <li>Electrotherapy & Ultrasound Treatment</li>
+          <li>Manual Therapy & Soft Tissue Mobilisation</li>
+          <li>Exercise Therapy & Rehabilitation</li>
+          <li>Dry Needling & Cupping</li>
+          <li>Post-Surgical Rehabilitation</li>
+          <li>Sports Performance & Injury Prevention</li>
+          <li>Neurological Rehabilitation</li>
+          <li>Geriatric & Paediatric Physiotherapy</li>
+        </ul>
+        <a href="booking.html" class="btn btn--primary">Book In-Clinic →</a>
+      </div>
+    </div>
+
+    <div class="service-detail-block reverse reveal" id="home">
+      <div class="service-detail__img">🏠</div>
+      <div class="service-detail__content">
+        <div class="section-label">Home Visit</div>
+        <h2>Home Visit Physiotherapy</h2>
+        <p>Can't make it to the clinic? No problem. Our certified mobile physiotherapists bring professional-grade care directly to your home — whether you're recovering from surgery, managing a chronic condition, or simply need the convenience.</p>
+        <p>Home visits are especially popular with elderly patients, post-operative patients, and those with mobility limitations. We bring all necessary equipment so you receive the same quality of care as in the clinic.</p>
+        <ul class="service-detail__list">
+          <li>Post-Operative Home Recovery Programs</li>
+          <li>Elderly & Geriatric Care at Home</li>
+          <li>Stroke & Neurological Rehab</li>
+          <li>Mobility & Balance Training</li>
+          <li>Chronic Pain Management</li>
+          <li>Custom Home Exercise Programs</li>
+          <li>Equipment provided — no extra charge</li>
+          <li>Flexible morning & evening slots</li>
+        </ul>
+        <a href="booking.html?type=home" class="btn btn--primary">Request Home Visit →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONDITIONS -->
+  <section class="conditions" id="conditions">
+    <div class="container">
+      <div class="section-label reveal">Specialisations</div>
+      <h2 class="section-title reveal">Conditions We Treat</h2>
+      <div class="conditions-grid">
+        <div class="condition-pill reveal">Back & Spine Pain</div>
+        <div class="condition-pill reveal">Sports Injuries</div>
+        <div class="condition-pill reveal">Post-Surgery Rehab</div>
+        <div class="condition-pill reveal">Neck & Shoulder Pain</div>
+        <div class="condition-pill reveal">Knee & Joint Pain</div>
+        <div class="condition-pill reveal">Neurological Rehab</div>
+        <div class="condition-pill reveal">Frozen Shoulder</div>
+        <div class="condition-pill reveal">Sciatica</div>
+        <div class="condition-pill reveal">Arthritis Management</div>
+        <div class="condition-pill reveal">Pediatric Physio</div>
+        <div class="condition-pill reveal">Elderly Care</div>
+        <div class="condition-pill reveal">Posture Correction</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-banner__inner reveal">
+        <div>
+          <h2>Not sure which service you need?</h2>
+          <p>Call us or WhatsApp and we'll guide you to the right treatment.</p>
+        </div>
+        <div class="cta-banner__btns">
+          <a href="booking.html" class="btn btn--white">Book Appointment →</a>
+          <a href="tel:+911234567890" class="btn btn--outline-white">📞 Call Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <a href="https://wa.me/911234567890" class="whatsapp-float" target="_blank">
+    <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom" style="border-top:none;padding-top:32px;padding-bottom:32px;">
+        <p>© 2026 Mediphyme. All rights reserved.</p>
+        <p>Designed by <a href="#">Ayush</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
